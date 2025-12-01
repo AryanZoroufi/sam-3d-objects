@@ -1,15 +1,15 @@
 astor==0.8.1
 async-timeout==4.0.3
-auto_gptq==0.7.1
+# auto_gptq==0.7.1
 autoflake==2.3.1
 av==12.0.0
 bitsandbytes==0.43.0
 black==24.3.0
-bpy==4.3.0
+# bpy==4.3.0
 colorama==0.4.6
 conda-pack==0.7.1
 crcmod==1.7
-cuda-python==12.1.0
+# cuda-python==12.1.0
 dataclasses==0.6
 decord==0.6.0
 deprecation==2.1.0
@@ -43,8 +43,8 @@ mosaicml-streaming==0.7.5
 nvidia-cuda-nvcc-cu12==12.1.105
 nvidia-pyindex==1.0.9
 objsize==0.7.0
-open3d==0.18.0
-opencv-python==4.9.0.80
+# open3d==0.18.0
+# opencv-python==4.9.0.80
 OpenEXR==3.3.3
 optimum==1.18.1
 optree==0.14.1
@@ -53,7 +53,7 @@ panda3d-gltf==1.2.1
 pdoc3==0.10.0
 peft==0.10.0
 pip-system-certs==4.0
-point-cloud-utils==0.29.5
+# point-cloud-utils==0.29.5
 polyscope==2.3.0
 pycocotools==2.0.7
 pydot==1.4.2
