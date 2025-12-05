@@ -7,11 +7,11 @@ from pytorch3d.structures import Meshes
 from pytorch3d.renderer.mesh.textures import TexturesVertex
 
 from utils3d.numpy import (
-    depth_edge,
-    normals_edge,
-    points_to_normals,
-    image_uv,
-    image_mesh,
+    depth_map_edge,           
+    normal_map_edge,          
+    point_map_to_normal_map, 
+    uv_map,                  
+    build_mesh_from_map,      
 )
 
 np.acos = np.arccos  # sam3d_objects-3dfy version of numpy doesn't have acos
